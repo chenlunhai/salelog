@@ -1,0 +1,24 @@
+<IfModule mod_rewrite.c>
+RewriteEngine On
+RewriteBase /
+
+# 首页重定向
+RewriteRule ^index\.html$ / [R=301,L]
+
+# 审计报告动态路由: /audit/北方事业部 -> dynamic_pages.php
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteRule ^audit/(.*)$ /dynamic_pages.php [L,QSA]
+
+# 人员详情页: /北方事业部/吴小磊_日报详情.html -> dynamic_pages.php
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_URI} _日报详情\.html$
+RewriteRule ^(.*)$ /dynamic_pages.php [L,QSA]
+
+# 部门列表页: /北方事业部/ -> dynamic_pages.php
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{REQUEST_URI} !^/audit_reports/
+RewriteCond %{REQUEST_URI} !^/logs/
+RewriteCond %{REQUEST_URI} !^/api/
+RewriteRule ^([^/]+)/?$ /dynamic_pages.php [L,QSA]
+</IfModule>

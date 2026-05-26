@@ -1,0 +1,380 @@
+/* 全局样式 */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #f5f7fa;
+    padding: 20px;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* 头部样式 */
+.header {
+    background: linear-gradient(135deg, #1a237e 0%, #283593 100%);
+    color: white;
+    padding: 30px;
+    border-radius: 10px;
+    margin-bottom: 30px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.header h1 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+
+.header .period {
+    font-size: 1.2rem;
+    opacity: 0.9;
+}
+
+/* 面包屑导航 */
+.breadcrumb {
+    background-color: white;
+    padding: 15px 20px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.breadcrumb a {
+    color: #1a237e;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.breadcrumb a:hover {
+    color: #3949ab;
+    text-decoration: underline;
+}
+
+.breadcrumb span {
+    color: #666;
+    margin: 0 5px;
+}
+
+/* 统计卡片 */
+.stats-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.stat-card {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.stat-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.stat-card h3 {
+    color: #1a237e;
+    margin-bottom: 15px;
+    font-size: 1.3rem;
+}
+
+.stat-number {
+    font-size: 2.5rem;
+    font-weight: bold;
+    color: #3949ab;
+    margin-bottom: 10px;
+}
+
+.stat-label {
+    color: #666;
+    font-size: 0.9rem;
+}
+
+/* 部门卡片 */
+.dept-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    gap: 25px;
+    margin-bottom: 40px;
+}
+
+.dept-card {
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.dept-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.1);
+}
+
+.dept-header {
+    background: linear-gradient(135deg, #3949ab 0%, #5c6bc0 100%);
+    color: white;
+    padding: 20px;
+}
+
+.dept-header h3 {
+    font-size: 1.5rem;
+    margin-bottom: 5px;
+}
+
+.dept-body {
+    padding: 25px;
+}
+
+.dept-stats {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid #eee;
+}
+
+.dept-stat {
+    text-align: center;
+}
+
+.dept-stat .number {
+    font-size: 1.8rem;
+    font-weight: bold;
+    color: #3949ab;
+}
+
+.dept-stat .label {
+    font-size: 0.9rem;
+    color: #666;
+}
+
+.people-list {
+    margin-top: 15px;
+}
+
+.people-list h4 {
+    color: #1a237e;
+    margin-bottom: 10px;
+}
+
+.people-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.person-link {
+    display: block;
+    background: #f0f2ff;
+    padding: 10px 15px;
+    border-radius: 6px;
+    text-decoration: none;
+    color: #3949ab;
+    font-weight: 500;
+    transition: all 0.3s;
+    text-align: center;
+}
+
+.person-link:hover {
+    background: #3949ab;
+    color: white;
+    transform: translateY(-2px);
+}
+
+.dept-actions {
+    margin-top: 20px;
+    text-align: center;
+}
+
+.btn {
+    display: inline-block;
+    background: #3949ab;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 500;
+    transition: background 0.3s, transform 0.3s;
+    border: none;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background: #283593;
+    transform: translateY(-2px);
+}
+
+.btn-secondary {
+    background: #757de8;
+}
+
+.btn-secondary:hover {
+    background: #5c6bc0;
+}
+
+/* 人员详情页 */
+.person-header {
+    background: linear-gradient(135deg, #5c6bc0 0%, #7986cb 100%);
+    color: white;
+    padding: 30px;
+    border-radius: 10px;
+    margin-bottom: 30px;
+}
+
+.person-header h1 {
+    font-size: 2.2rem;
+    margin-bottom: 10px;
+}
+
+.person-info {
+    display: flex;
+    gap: 30px;
+    margin-top: 15px;
+    flex-wrap: wrap;
+}
+
+.info-item {
+    background: rgba(255, 255, 255, 0.1);
+    padding: 10px 20px;
+    border-radius: 6px;
+    backdrop-filter: blur(10px);
+}
+
+/* 日报表格 */
+.daily-reports {
+    background: white;
+    border-radius: 10px;
+    padding: 30px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    margin-bottom: 30px;
+}
+
+.daily-reports h2 {
+    color: #1a237e;
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #f0f2ff;
+}
+
+.reports-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+.reports-table th {
+    background: #f8f9ff;
+    color: #1a237e;
+    padding: 15px;
+    text-align: left;
+    font-weight: 600;
+    border-bottom: 2px solid #e0e0e0;
+}
+
+.reports-table td {
+    padding: 15px;
+    border-bottom: 1px solid #eee;
+    vertical-align: top;
+}
+
+.reports-table tr:hover {
+    background: #f8f9ff;
+}
+
+.reports-table tr:last-child td {
+    border-bottom: none;
+}
+
+/* 个人小结 */
+.person-summary {
+    background: white;
+    border-radius: 10px;
+    padding: 30px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    margin-bottom: 30px;
+}
+
+.person-summary h2 {
+    color: #1a237e;
+    margin-bottom: 20px;
+}
+
+.summary-content {
+    background: #f8f9ff;
+    padding: 20px;
+    border-radius: 8px;
+    line-height: 1.8;
+}
+
+/* 导航按钮 */
+.nav-buttons {
+    display: flex;
+    gap: 15px;
+    margin-top: 30px;
+    justify-content: center;
+}
+
+/* 响应式设计 */
+@media (max-width: 768px) {
+    .dept-cards {
+        grid-template-columns: 1fr;
+    }
+    
+    .stats-container {
+        grid-template-columns: 1fr;
+    }
+    
+    .people-grid {
+        grid-template-columns: repeat(auto-fill, minmax(100px, 1fr));
+    }
+    
+    .reports-table {
+        display: block;
+        overflow-x: auto;
+    }
+    
+    .person-info {
+        flex-direction: column;
+        gap: 10px;
+    }
+    
+    .nav-buttons {
+        flex-direction: column;
+    }
+    
+    .btn {
+        width: 100%;
+        text-align: center;
+    }
+}
+
+/* 打印样式 */
+@media print {
+    .header, .breadcrumb, .nav-buttons {
+        display: none;
+    }
+    
+    body {
+        background: white;
+        padding: 0;
+    }
+    
+    .daily-reports, .person-summary {
+        box-shadow: none;
+        border: 1px solid #ddd;
+    }
+}
